@@ -10,13 +10,13 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Ben Gurion',de,Persons,#ff0000,#ff0000,1,0.4477535884134822
 'EU Sanktionen Israel',de,Organisations,#ff00ff,#ff00ff,3,0.4442263466174248
 'Israel Katz',de,Persons,#ff0000,#ff0000,2,0.4340750529628715
-'Benjamin Nethanjahu',de,Persons,#ff0000,#ff0000,1,0.42559019300562495
+'Benjamin Nethanjahu',de,Persons,#ff0000,#ff0000,1,0.4255901930056249
 'ICC Israel',de,Organisations,#ff00ff,#ff00ff,1,0.3633426505184391
 'Nakba',de,Topics,#00ff00,#00ff00,1,0.35820771194825
-'Sde Teiman',de,Places,#00ffff,#00ffff,1,0.35797801425
 'adidas Israel',de,Companies,#0000ff,#0000ff,1,0.3209240544462053
 'Assoziierungsabkommen EU-Israel',de,Organisations,#ff00ff,#ff00ff,1,0.320492940645015
 'Elbit Systems',de,Companies,#0000ff,#0000ff,1,0.3051493465614406
+'Sde Teiman',de,Places,#00ffff,#00ffff,1,0.3042813121125
 'Golda Meir',de,Persons,#ff0000,#ff0000,1,0.3024387047612499
 'Sylvia Rafael',de,Persons,#ff0000,#ff0000,1,0.2766929127885467
 'Jassir Arafat',de,Persons,#ff0000,#ff0000,1,0.2597941898242026
